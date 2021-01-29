@@ -26,7 +26,7 @@ How much to brighten the reference image for each line, affects how often the PF
 
 ***
 
-#### Tests
+#### Neighbour Tests
 When the PFM is looking for next darkest path, this value affects how many directions it should test. It can subtle change overall accuracy of the image, for a final render a higher value is recommended.
 
 (Integer - Min: 1, Max: 720)
